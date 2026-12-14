@@ -1,0 +1,2 @@
+# Колесо под RTX 50 (sm_120). Официальные CUDA-колёса собраны только до sm_90.
+llama-cpp-python @ https://huggingface.co/boneylizardwizard/llama_cpp_python-0.3.16-cp312-cp312-win_amd64/resolve/main/llama_cpp_python-0.3.16-cp312-cp312-win_amd64.whl
